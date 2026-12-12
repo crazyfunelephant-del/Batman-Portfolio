@@ -29,25 +29,60 @@
       <p class="eyebrow">Portfolio / Test record</p>
       <h1>Verification log</h1>
       <p class="lead">Validation results, accessibility scans, and screenshots for all seven portfolio pages, including this log.</p>
+      <dl class="project-facts">
+        <dt>Name</dt>
+        <dd>Emily Goodwin</dd>
+        <dt>Site</dt>
+        <dd><a href="https://crazyfunelephant-del.github.io/Batman-Portfolio/">https://crazyfunelephant-del.github.io/Batman-Portfolio/</a></dd>
+        <dt>Project</dt>
+        <dd>Gotham Files: a web design portfolio documenting four Batman-themed course projects.</dd>
+      </dl>
       <a class="button secondary" href="#evidence">Jump to screenshots</a>
     </header>
 
-    <section class="section prose" aria-labelledby="method-title">
-      <h2 id="method-title">How it was checked</h2>
-      <p>The portfolio targets <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2 Level AA</a>. Like the <a href="https://crazyfunelephant-del.github.io/Gotham-Tiles/verification-log.html">Gotham Tiles verification log</a>, this log records the tools, the checks beyond those tools, and the evidence page by page. The checks were run on <time datetime="2026-12-12">December 12, 2026</time>.</p>
-      <ul>
-        <li><a href="https://validator.w3.org/nu/">W3C Nu Html Checker</a> 26.12.12 checked each page's HTML. The shared CSS and original SVG also passed Nu validation.</li>
-        <li><a href="https://github.com/dequelabs/axe-core">Deque axe-core</a> 4.11.1, the engine behind axe DevTools, scanned the pages in Chromium with the WCAG 2.0, 2.1, and 2.2 A and AA rules and best practices.</li>
-        <li>Keyboard checks confirmed that Tab reached every link in order, focus stayed visible, and the skip link moved focus to the main content.</li>
-        <li>All seven pages fit without horizontal scrolling at 320 CSS pixels and at a 768-pixel viewport with the base text size doubled. The lowest measured contrast was about 9.85:1 for text and 7.75:1 for focus outlines against the surrounding surface.</li>
-      </ul>
-      <p>These results describe the local portfolio build, not the four linked sites. Automated checks and targeted browser checks do not certify full WCAG conformance.</p>
+    <section class="section prose" aria-labelledby="build-title">
+      <h2 id="build-title">How I built this</h2>
+      <p>I used GitHub Copilot in VS Code to build a portfolio about my four earlier sites. Each case study links to the original project and pairs a description of the site with my reflection on what I learned.</p>
+      <p>I asked Copilot to build seven semantic HTML pages without <code>&lt;div&gt;</code> elements, use one shared stylesheet, and link every page to this verification log. I based the charcoal, yellow, and blue palette on Gotham Tiles and used its <a href="https://crazyfunelephant-del.github.io/Gotham-Tiles/verification-log.html">verification log</a> as a model for documenting the checks.</p>
+      <p>The portfolio uses relative links and needs no JavaScript or build step, so the same files work as a local preview or on GitHub Pages. The <a href="design-notes.html">design notes</a> explain the numbered case files, the color choices, and the shared navigation.</p>
     </section>
 
-    <section class="section" id="evidence" aria-labelledby="evidence-title">
+    <section class="section prose" aria-labelledby="findings-title">
+      <h2 id="findings-title">What the checks found</h2>
+      <p>I checked the local portfolio against <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2 Level AA</a> criteria on <time datetime="2026-12-12">December 12, 2026</time>. The results below cover the portfolio, not the four original sites.</p>
+      <ul>
+        <li><strong>HTML and accessibility:</strong> The checker reported no HTML errors or warnings, and axe reported no violations on any page. The shared CSS and original SVG also passed Nu validation.</li>
+        <li><strong>Keyboard navigation:</strong> Tab reached every link in order, focus stayed visible, and activating the skip link moved focus to the main content.</li>
+        <li><strong>Layout and reflow:</strong> An early desktop layout left the fourth project card alone on its own row. I changed the grid to show two cards per row on wide screens. All pages fit without horizontal scrolling at 320 CSS pixels and at 768 pixels with the base text size doubled.</li>
+        <li><strong>Contrast:</strong> The lowest measured contrast was about 9.85:1 for text and 7.75:1 for focus outlines against their surrounding surfaces.</li>
+      </ul>
+      <p>Automated checks and targeted browser tests do not certify full WCAG conformance.</p>
+    </section>
+
+    <section class="section prose" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Evidence</h2>
+      <p><a href="https://validator.w3.org/nu/">W3C Nu Html Checker</a> 26.12.12 validated the HTML. <a href="https://github.com/dequelabs/axe-core">Deque axe-core</a> 4.11.1 scanned each page in Chromium using WCAG 2.0, 2.1, and 2.2 A and AA rules and best practices. Select a page name to find its screenshots.</p>
+      <table class="results-table">
+        <caption>Automated results by page</caption>
+        <thead>
+          <tr><th scope="col">Page</th><th scope="col">Nu Html Checker</th><th scope="col">axe-core</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><a href="#home-results">Home</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#history-results">Batman History</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#decades-results">Batman Decades</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#gear-results">Gotham Gear</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#tiles-results">Gotham Tiles</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#design-results">Design notes</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+          <tr><th scope="row"><a href="#log-results">Verification log</a></th><td>0 errors, 0 warnings</td><td>0 violations</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" id="evidence" aria-labelledby="screenshots-title">
       <p class="eyebrow">Seven pages / Two checks each</p>
-      <h2 id="evidence-title">Results and screenshots</h2>
-      <p class="prose">Every page returned zero HTML errors, zero HTML warnings, and zero axe violations. Select either screenshot to see it at full size. The axe screenshots show a local report from the actual browser scan, not the browser extension.</p>
+      <h2 id="screenshots-title">Screenshots</h2>
+      <p class="prose">Select a screenshot to see it at full size. The axe screenshots show local reports from the browser scans, not the axe DevTools extension.</p>
 
       <section class="evidence-card" aria-labelledby="home-results">
         <h3 id="home-results">Home</h3>

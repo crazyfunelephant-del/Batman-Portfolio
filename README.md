@@ -16,7 +16,7 @@ client-side JavaScript is required.
 | [Gotham Gear](./retail-storefront.html) | Explains the fictional shop, its product pages, and its original artwork. |
 | [Gotham Tiles](./css-game.html) | Explains how a Mahjong solitaire game works without JavaScript. |
 | [Design notes](./design-notes.html) | Explains the layout, palette, and interaction choices. |
-| [Verification log](./verification-log.html) | Describes the checks and provides evidence from all seven pages. |
+| [Verification log](./verification-log.html) | Records the project details, how it was built, test findings, and evidence for all seven pages. |
 
 ## Preview and publish
 

@@ -242,6 +242,46 @@ main {
   margin-top: 0.5rem;
 }
 
+.project-facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  margin: 1.25rem 0 0;
+}
+
+.project-facts dt {
+  font-weight: 700;
+}
+
+.project-facts dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.results-table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+  background: var(--panel);
+  text-align: left;
+}
+
+.results-table caption {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.results-table th,
+.results-table td {
+  padding: clamp(0.35rem, 1.5vw, 0.75rem);
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.results-table thead {
+  background: var(--raised);
+}
+
 .project-grid,
 .evidence-pair {
   display: grid;
