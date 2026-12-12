@@ -45,6 +45,7 @@
       <p>I used GitHub Copilot in VS Code to build a portfolio about my four earlier sites. Each case study links to the original project and pairs a description of the site with my reflection on what I learned.</p>
       <p>I asked Copilot to build seven semantic HTML pages without <code>&lt;div&gt;</code> elements, use one shared stylesheet, and link every page to this verification log. I based the charcoal, yellow, and blue palette on Gotham Tiles and used its <a href="https://crazyfunelephant-del.github.io/Gotham-Tiles/verification-log.html">verification log</a> as a model for documenting the checks.</p>
       <p>The portfolio uses relative links and needs no JavaScript or build step, so the same files work as a local preview or on GitHub Pages. The <a href="design-notes.html">design notes</a> explain the numbered case files, the color choices, and the shared navigation.</p>
+      <p>VS Code used GPT 6.2-Sol to build the site running Copilot Fusion with high effort level.</p>
     </section>
 
     <section class="section prose" aria-labelledby="findings-title">
@@ -56,7 +57,6 @@
         <li><strong>Layout and reflow:</strong> An early desktop layout left the fourth project card alone on its own row. I changed the grid to show two cards per row on wide screens. All pages fit without horizontal scrolling at 320 CSS pixels and at 768 pixels with the base text size doubled.</li>
         <li><strong>Contrast:</strong> The lowest measured contrast was about 9.85:1 for text and 7.75:1 for focus outlines against their surrounding surfaces.</li>
       </ul>
-      <p>Automated checks and targeted browser tests do not certify full WCAG conformance.</p>
     </section>
 
     <section class="section prose" aria-labelledby="evidence-title">
