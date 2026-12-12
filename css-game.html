@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gotham Tiles | Gotham Files</title>
+  <meta name="description" content="A case study about Gotham Tiles, a keyboard-playable Mahjong solitaire game made with HTML and CSS.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand wrap"><a href="index.html">Gotham Files</a><span>A web design portfolio</span></p>
+    <nav class="wrap" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="landing-page.html">Landing page</a></li>
+        <li><a href="media-site.html">Media site</a></li>
+        <li><a href="retail-storefront.html">Storefront</a></li>
+        <li><a href="css-game.html" aria-current="page">CSS game</a></li>
+        <li><a href="design-notes.html">Design notes</a></li>
+        <li><a href="verification-log.html">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="hero case-hero">
+      <p class="eyebrow">Case file 04 / CSS game</p>
+      <h1>Gotham Tiles</h1>
+      <p class="lead">A Batman-themed Mahjong solitaire game with three levels, playable by keyboard without JavaScript.</p>
+      <a class="button" href="https://crazyfunelephant-del.github.io/Gotham-Tiles/">Visit Gotham Tiles</a>
+    </header>
+
+    <section class="section prose" aria-labelledby="about-title">
+      <h2 id="about-title">What the site does</h2>
+      <p>Players clear the board by matching pairs of free tiles. The three boards grow from 36 to 108 tiles, with more layers on the harder levels. A how-to-play page teaches the rules before the first full board.</p>
+      <p>Each tile is backed by a checkbox. The <code>:checked</code> and <code>:has()</code> selectors track which tiles are selected, blocked, or cleared. Players use Tab and Shift+Tab to reach free tiles and Space to select them.</p>
+    </section>
+
+    <section class="section prose reflection" aria-labelledby="learned-title">
+      <h2 id="learned-title">What I learned building it</h2>
+      <p>The hardest part of the assignment was coming up with an idea for a good CSS game. My family likes to play Mahjong but I wasn't sure if AI could build such a complex tile game with only CSS with no Javascript. AI delivered and build the game and even used Playwright to test playing the game to ensure all 3 levels have winnable solutions. I also asked AI to take all the screenshots for the verification log and it ran the W3C validator and Axe Dev Tools for me. I did still manually verify but AI built my site with 100% WCAG 2.2 AA compliance just as I prompted it to create. The only difficult part was learning how to use GitHub to publish my website. I followed an online tutorial and then needed to modify the GitHub Verification Log to use a different URL for my site and to take a different screenshot of the Verification Log webpage since it wasn't on Neocities.</p>
+    </section>
+
+    <nav class="section project-nav" aria-label="Project sequence">
+      <a href="retail-storefront.html">Previous: Gotham Gear</a>
+      <a href="design-notes.html">Next: Portfolio design notes</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wrap"><span>Gotham Files / Web design portfolio</span><a href="verification-log.html">Verification log</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gotham Files | Web Design Portfolio</title>
+  <meta name="description" content="Four Batman-themed web projects and what I learned about HTML, CSS, accessibility, and publishing.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand wrap"><a href="index.html">Gotham Files</a><span>A web design portfolio</span></p>
+    <nav class="wrap" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="landing-page.html">Landing page</a></li>
+        <li><a href="media-site.html">Media site</a></li>
+        <li><a href="retail-storefront.html">Storefront</a></li>
+        <li><a href="css-game.html">CSS game</a></li>
+        <li><a href="design-notes.html">Design notes</a></li>
+        <li><a href="verification-log.html">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="home-title">
+      <header>
+        <p class="eyebrow">Project archive / 01&ndash;04</p>
+        <h1 id="home-title">Building for <span>Gotham.</span></h1>
+        <p class="lead">I built four Batman-themed websites, starting with a history page and ending with a playable Mahjong game. These are the sites, the problems I ran into, and what I learned along the way.</p>
+        <ul class="actions">
+          <li><a class="button" href="#projects">Explore the projects</a></li>
+          <li><a class="button secondary" href="design-notes.html">Read the design notes</a></li>
+        </ul>
+      </header>
+      <img class="hero-art" src="signal.svg" width="480" height="320" alt="">
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <p class="eyebrow">Four builds, in order</p>
+      <h2 id="projects-title">The project files</h2>
+      <ol class="project-grid">
+        <li>
+          <article class="card">
+            <p class="eyebrow">01 / Landing page</p>
+            <h3>Batman History</h3>
+            <p>From the 1939 comics debut to film and television, a one-page history traces the ways Batman has changed.</p>
+            <a class="card-link" href="landing-page.html">Read the Batman History case study</a>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <p class="eyebrow">02 / Media site</p>
+            <h3>Batman Decades</h3>
+            <p>Trailers and written comparisons show how the 1960s, 1980s, and 2000s put different versions of Batman on screen.</p>
+            <a class="card-link" href="media-site.html">Read the Batman Decades case study</a>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <p class="eyebrow">03 / Retail storefront</p>
+            <h3>Gotham Gear</h3>
+            <p>A fictional storefront brings together original product illustrations, a catalog, and a specifications comparison.</p>
+            <a class="card-link" href="retail-storefront.html">Read the Gotham Gear case study</a>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <p class="eyebrow">04 / CSS game</p>
+            <h3>Gotham Tiles</h3>
+            <p>Three Mahjong solitaire boards use HTML checkboxes and CSS instead of JavaScript. All three are playable with a keyboard.</p>
+            <a class="card-link" href="css-game.html">Read the Gotham Tiles case study</a>
+          </article>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wrap"><span>Gotham Files / Web design portfolio</span><a href="verification-log.html">Verification log</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification Log | Gotham Files</title>
+  <meta name="description" content="HTML validation, axe accessibility scans, and keyboard and layout checks for all seven Gotham Files pages.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand wrap"><a href="index.html">Gotham Files</a><span>A web design portfolio</span></p>
+    <nav class="wrap" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="landing-page.html">Landing page</a></li>
+        <li><a href="media-site.html">Media site</a></li>
+        <li><a href="retail-storefront.html">Storefront</a></li>
+        <li><a href="css-game.html">CSS game</a></li>
+        <li><a href="design-notes.html">Design notes</a></li>
+        <li><a href="verification-log.html" aria-current="page">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="hero case-hero">
+      <p class="eyebrow">Portfolio / Test record</p>
+      <h1>Verification log</h1>
+      <p class="lead">Validation results, accessibility scans, and screenshots for all seven portfolio pages, including this log.</p>
+      <a class="button secondary" href="#evidence">Jump to screenshots</a>
+    </header>
+
+    <section class="section prose" aria-labelledby="method-title">
+      <h2 id="method-title">How it was checked</h2>
+      <p>The portfolio targets <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2 Level AA</a>. Like the <a href="https://crazyfunelephant-del.github.io/Gotham-Tiles/verification-log.html">Gotham Tiles verification log</a>, this log records the tools, the checks beyond those tools, and the evidence page by page. The checks were run on <time datetime="2026-12-12">December 12, 2026</time>.</p>
+      <ul>
+        <li><a href="https://validator.w3.org/nu/">W3C Nu Html Checker</a> 26.12.12 checked each page's HTML. The shared CSS and original SVG also passed Nu validation.</li>
+        <li><a href="https://github.com/dequelabs/axe-core">Deque axe-core</a> 4.11.1, the engine behind axe DevTools, scanned the pages in Chromium with the WCAG 2.0, 2.1, and 2.2 A and AA rules and best practices.</li>
+        <li>Keyboard checks confirmed that Tab reached every link in order, focus stayed visible, and the skip link moved focus to the main content.</li>
+        <li>All seven pages fit without horizontal scrolling at 320 CSS pixels and at a 768-pixel viewport with the base text size doubled. The lowest measured contrast was about 9.85:1 for text and 7.75:1 for focus outlines against the surrounding surface.</li>
+      </ul>
+      <p>These results describe the local portfolio build, not the four linked sites. Automated checks and targeted browser checks do not certify full WCAG conformance.</p>
+    </section>
+
+    <section class="section" id="evidence" aria-labelledby="evidence-title">
+      <p class="eyebrow">Seven pages / Two checks each</p>
+      <h2 id="evidence-title">Results and screenshots</h2>
+      <p class="prose">Every page returned zero HTML errors, zero HTML warnings, and zero axe violations. Select either screenshot to see it at full size. The axe screenshots show a local report from the actual browser scan, not the browser extension.</p>
+
+      <section class="evidence-card" aria-labelledby="home-results">
+        <h3 id="home-results">Home</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-index.png"><img src="screenshots/w3c-index.png" width="1120" height="450" alt="Open the W3C result for Home"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-index.png"><img src="screenshots/axe-index.png" width="1120" height="650" alt="Open the axe result for Home"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="history-results">
+        <h3 id="history-results">Batman History</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-landing-page.png"><img src="screenshots/w3c-landing-page.png" width="1120" height="450" alt="Open the W3C result for Batman History"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-landing-page.png"><img src="screenshots/axe-landing-page.png" width="1120" height="650" alt="Open the axe result for Batman History"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="decades-results">
+        <h3 id="decades-results">Batman Decades</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-media-site.png"><img src="screenshots/w3c-media-site.png" width="1120" height="450" alt="Open the W3C result for Batman Decades"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-media-site.png"><img src="screenshots/axe-media-site.png" width="1120" height="650" alt="Open the axe result for Batman Decades"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="gear-results">
+        <h3 id="gear-results">Gotham Gear</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-retail-storefront.png"><img src="screenshots/w3c-retail-storefront.png" width="1120" height="450" alt="Open the W3C result for Gotham Gear"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-retail-storefront.png"><img src="screenshots/axe-retail-storefront.png" width="1120" height="650" alt="Open the axe result for Gotham Gear"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="tiles-results">
+        <h3 id="tiles-results">Gotham Tiles</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-css-game.png"><img src="screenshots/w3c-css-game.png" width="1120" height="450" alt="Open the W3C result for Gotham Tiles"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-css-game.png"><img src="screenshots/axe-css-game.png" width="1120" height="650" alt="Open the axe result for Gotham Tiles"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="design-results">
+        <h3 id="design-results">Design notes</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-design-notes.png"><img src="screenshots/w3c-design-notes.png" width="1120" height="450" alt="Open the W3C result for Design notes"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-design-notes.png"><img src="screenshots/axe-design-notes.png" width="1120" height="650" alt="Open the axe result for Design notes"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+
+      <section class="evidence-card" aria-labelledby="log-results">
+        <h3 id="log-results">Verification log</h3>
+        <ul class="evidence-pair">
+          <li><figure>
+            <a href="screenshots/w3c-verification-log.png"><img src="screenshots/w3c-verification-log.png" width="1120" height="450" alt="Open the W3C result for the Verification log"></a>
+            <figcaption>W3C Nu Html Checker: 0 errors, 0 warnings.</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="screenshots/axe-verification-log.png"><img src="screenshots/axe-verification-log.png" width="1120" height="650" alt="Open the axe result for the Verification log"></a>
+            <figcaption>axe-core: 0 violations.</figcaption>
+          </figure></li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wrap"><span>Gotham Files / Web design portfolio</span><a href="verification-log.html">Verification log</a></p>
+  </footer>
+</body>
+</html>

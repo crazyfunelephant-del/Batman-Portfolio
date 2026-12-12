@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Notes | Gotham Files</title>
+  <meta name="description" content="Why Gotham Files uses a case-file layout, a high-contrast palette, and a single stylesheet.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand wrap"><a href="index.html">Gotham Files</a><span>A web design portfolio</span></p>
+    <nav class="wrap" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="landing-page.html">Landing page</a></li>
+        <li><a href="media-site.html">Media site</a></li>
+        <li><a href="retail-storefront.html">Storefront</a></li>
+        <li><a href="css-game.html">CSS game</a></li>
+        <li><a href="design-notes.html" aria-current="page">Design notes</a></li>
+        <li><a href="verification-log.html">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="hero case-hero">
+      <p class="eyebrow">Portfolio / Design rationale</p>
+      <h1>Design notes</h1>
+      <p class="lead">The four sites tell different stories. The portfolio gives them a consistent structure without making them look like four versions of the same project.</p>
+    </header>
+
+    <section class="section prose" aria-labelledby="visual-title">
+      <h2 id="visual-title">Why a case-file layout?</h2>
+      <p>The numbered files put the projects in the order I built them. The home page is a quick index, while each file gives the project summary and reflection room to breathe. Keeping the same order within each case study lets readers compare what I learned without searching for it.</p>
+      <p>I took the charcoal panels, signal yellow, and visible blue focus rings from the visual direction of <a href="css-game.html">Gotham Tiles</a>. Yellow calls attention to links and labels; blue is reserved for keyboard focus. The skyline drawing sits beside the introduction rather than behind it, so the text never depends on a busy image for contrast. It uses simple, original shapes instead of character artwork.</p>
+    </section>
+
+    <section class="section prose" aria-labelledby="interaction-title">
+      <h2 id="interaction-title">Why keep the interaction simple?</h2>
+      <p>A portfolio should make it easy to read and to leave for the original work. Ordinary links do both without JavaScript. The same main menu appears on every page, the current page is marked, and a skip link lets keyboard users bypass repeated navigation.</p>
+      <p>The project cards stack when space is tight. The design keeps the same reading order at every width, limits the length of reflection paragraphs, and uses no animation.</p>
+    </section>
+
+    <section class="section prose reflection" aria-labelledby="publish-title">
+      <h2 id="publish-title">Why one stylesheet?</h2>
+      <p>The portfolio is small enough that the same styles can handle all seven pages. One stylesheet keeps changes to contrast, spacing, and focus visible across the whole site. Relative links work both from the repository's GitHub Pages path and from an extracted copy on a computer.</p>
+      <a class="text-link" href="verification-log.html">See how the portfolio was verified</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wrap"><span>Gotham Files / Web design portfolio</span><a href="verification-log.html">Verification log</a></p>
+  </footer>
+</body>
+</html>
